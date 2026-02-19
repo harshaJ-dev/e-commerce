@@ -1,0 +1,98 @@
+:root {
+  /* Default / Shared Variables */
+  --transition: all 0.3s ease;
+  --header-height: 70px;
+  --container-width: 1200px;
+}
+
+/* Electronics Theme */
+[data-theme='electronics'] {
+  --color-primary: #00f2ff; /* Neon Cyan */
+  --color-secondary: #7000ff; /* Neon Purple */
+  --color-bg-main: #0a0b10;
+  --color-bg-card: #161b22;
+  --color-text-main: #ffffff;
+  --color-text-muted: #8b949e;
+  --color-accent: #ff0055;
+  
+  --font-main: 'Inter', sans-serif;
+  --font-heading: 'Orbitron', sans-serif;
+  
+  --border-radius: 4px;
+  --shadow-main: 0 0 15px rgba(0, 242, 255, 0.2);
+  --card-border: 1px solid #30363d;
+}
+
+/* Fashion Theme */
+[data-theme='fashion'] {
+  --color-primary: #d4a373; /* Earthy Gold */
+  --color-secondary: #faedcd; /* Cream */
+  --color-bg-main: #fefae0;
+  --color-bg-card: #ffffff;
+  --color-text-main: #283618;
+  --color-text-muted: #606c38;
+  --color-accent: #bc6c25;
+
+  --font-main: 'Playfair Display', serif;
+  --font-heading: 'Montserrat', sans-serif;
+
+  --border-radius: 20px;
+  --shadow-main: 0 10px 30px rgba(212, 163, 115, 0.1);
+  --card-border: none;
+}
+
+/* Grocery Theme */
+[data-theme='grocery'] {
+  --color-primary: #2ead4e; /* Fresh Green */
+  --color-secondary: #ff9800; /* Vibrant Orange */
+  --color-bg-main: #f4f7f6;
+  --color-bg-card: #ffffff;
+  --color-text-main: #1f2937;
+  --color-text-muted: #6b7280;
+  --color-accent: #ef4444;
+
+  --font-main: 'Quicksand', sans-serif;
+  --font-heading: 'Fredoka One', cursive;
+
+  --border-radius: 12px;
+  --shadow-main: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+  --card-border: 1px solid #e5e7eb;
+}
+
+/* Global Styles using Variables */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background-color: var(--color-bg-main);
+  color: var(--color-text-main);
+  font-family: var(--font-main);
+  transition: var(--transition);
+  min-height: 100vh;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-heading);
+}
+
+.container {
+  width: 90%;
+  max-width: var(--container-width);
+  margin: 0 auto;
+}
+
+button {
+  cursor: pointer;
+  border: none;
+  outline: none;
+  font-family: inherit;
+  transition: var(--transition);
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
